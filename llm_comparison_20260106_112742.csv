@@ -1,0 +1,4 @@
+Model,Prompt,Response
+ChatGPT,One Word About Mega Star Boss Chiranjeevi!,OpenAI Error: Connection error.
+Gemini,One Word About Mega Star Boss Chiranjeevi!,Icon
+HuggingFace (LLaMA),One Word About Mega Star Boss Chiranjeevi!,Hugging Face Error: [WinError 10053] An established connection was aborted by the software in your host machine
